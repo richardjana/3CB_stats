@@ -1,0 +1,232 @@
+{
+    "decks": [
+        {
+            "index": 1,
+            "player": "Namse",
+            "cards": [
+                "Pendelhaven",
+                "Wasteland",
+                "Inkmoth Nexus",
+                "Option 1"
+            ]
+        },
+        {
+            "index": 2,
+            "player": "Schniggi",
+            "cards": [
+                "Sunken Citadel",
+                "Petrified Hamlet",
+                "Mirrex",
+                "Option 1"
+            ]
+        },
+        {
+            "index": 3,
+            "player": "BlackHole",
+            "cards": [
+                "Ifnir Deadlands",
+                "Death's Shadow",
+                "Death's Shadow",
+                "Option 3"
+            ]
+        },
+        {
+            "index": 4,
+            "player": "Silver Seraph",
+            "cards": [
+                "Senu, Keen-Eyed Protector",
+                "Force of Virtue",
+                "Quicksilver, Brash Blur",
+                "Option 2"
+            ]
+        },
+        {
+            "index": 5,
+            "player": "The Beast",
+            "cards": [
+                "Leyline of Singularity",
+                "Karakas",
+                "Inkmoth Nexus",
+                "Option 1"
+            ]
+        },
+        {
+            "index": 6,
+            "player": "Optimiert",
+            "cards": [
+                "Wasteland",
+                "Inkmoth Nexus",
+                "Pendelhaven",
+                "Option 1"
+            ]
+        },
+        {
+            "index": 7,
+            "player": "Michael W",
+            "cards": [
+                "Wasteland",
+                "Sunken Citadel",
+                "Ba Sing Se",
+                "Option 1"
+            ]
+        },
+        {
+            "index": 8,
+            "player": "Master_of_Desaster",
+            "cards": [
+                "Dark Depths",
+                "City of Traitors",
+                "Thespian's Stage",
+                "Option 1"
+            ]
+        },
+        {
+            "index": 9,
+            "player": "hug77",
+            "cards": [
+                "City of Traitors",
+                "Urza's Saga",
+                "Urza's Saga",
+                "Option 1"
+            ]
+        }
+    ],
+    "results": [
+        {
+            "index": 1,
+            "values": [
+                0,
+                3,
+                6,
+                0,
+                6,
+                2,
+                2,
+                6,
+                6,
+                31
+            ]
+        },
+        {
+            "index": 2,
+            "values": [
+                3,
+                0,
+                6,
+                0,
+                0,
+                3,
+                4,
+                6,
+                6,
+                28
+            ]
+        },
+        {
+            "index": 3,
+            "values": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "index": 4,
+            "values": [
+                6,
+                6,
+                6,
+                0,
+                0,
+                6,
+                6,
+                2,
+                6,
+                38
+            ]
+        },
+        {
+            "index": 5,
+            "values": [
+                0,
+                6,
+                6,
+                6,
+                0,
+                0,
+                0,
+                2,
+                6,
+                26
+            ]
+        },
+        {
+            "index": 6,
+            "values": [
+                2,
+                3,
+                6,
+                0,
+                6,
+                0,
+                2,
+                6,
+                6,
+                31
+            ]
+        },
+        {
+            "index": 7,
+            "values": [
+                2,
+                1,
+                6,
+                0,
+                6,
+                2,
+                0,
+                2,
+                6,
+                25
+            ]
+        },
+        {
+            "index": 8,
+            "values": [
+                0,
+                0,
+                6,
+                2,
+                2,
+                0,
+                2,
+                0,
+                6,
+                18
+            ]
+        },
+        {
+            "index": 9,
+            "values": [
+                0,
+                0,
+                6,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                6
+            ]
+        }
+    ],
+    "link": "https://www.mtg-forum.de/topic/177626-neuauflage-3-cards-blind-runde-169/"
+}

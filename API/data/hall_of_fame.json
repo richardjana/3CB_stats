@@ -2,19 +2,19 @@
     "table": [
         {
             "player": "Namse",
-            "score_mean": "53.46",
-            "score_sum": "8981.08",
-            "rounds_played": 168,
+            "score_mean": "53.52",
+            "score_sum": "9045.66",
+            "rounds_played": 169,
             "wins": 29,
-            "elo": "1652.82"
+            "elo": "1664.68"
         },
         {
             "player": "Schniggi",
-            "score_mean": "62.06",
-            "score_sum": "2606.64",
-            "rounds_played": 42,
+            "score_mean": "61.98",
+            "score_sum": "2664.97",
+            "rounds_played": 43,
             "wins": 10,
-            "elo": "1744.83"
+            "elo": "1743.97"
         },
         {
             "player": "Pumbaa6000",
@@ -26,19 +26,19 @@
         },
         {
             "player": "Michael W",
-            "score_mean": "50.88",
-            "score_sum": "7836.02",
-            "rounds_played": 154,
+            "score_mean": "50.89",
+            "score_sum": "7888.10",
+            "rounds_played": 155,
             "wins": 19,
-            "elo": "1704.99"
+            "elo": "1706.38"
         },
         {
             "player": "BlackHole",
-            "score_mean": "37.72",
+            "score_mean": "37.47",
             "score_sum": "5695.14",
-            "rounds_played": 151,
+            "rounds_played": 152,
             "wins": 6,
-            "elo": "1533.88"
+            "elo": "1510.87"
         },
         {
             "player": "lollonator",
@@ -50,43 +50,43 @@
         },
         {
             "player": "hug77",
-            "score_mean": "59.32",
-            "score_sum": "9728.32",
-            "rounds_played": 164,
+            "score_mean": "59.04",
+            "score_sum": "9740.82",
+            "rounds_played": 165,
             "wins": 31,
-            "elo": "1727.04"
+            "elo": "1697.13"
         },
         {
             "player": "Master_of_Desaster",
-            "score_mean": "49.52",
-            "score_sum": "7874.40",
-            "rounds_played": 159,
+            "score_mean": "49.45",
+            "score_sum": "7911.90",
+            "rounds_played": 160,
             "wins": 14,
-            "elo": "1625.26"
+            "elo": "1623.28"
         },
         {
             "player": "Optimiert",
-            "score_mean": "31.43",
-            "score_sum": "1351.39",
-            "rounds_played": 43,
+            "score_mean": "32.18",
+            "score_sum": "1415.98",
+            "rounds_played": 44,
             "wins": 2,
-            "elo": "1512.27"
+            "elo": "1534.84"
         },
         {
             "player": "The Beast",
-            "score_mean": "49.53",
-            "score_sum": "7578.84",
-            "rounds_played": 153,
+            "score_mean": "49.56",
+            "score_sum": "7633.01",
+            "rounds_played": 154,
             "wins": 19,
-            "elo": "1627.10"
+            "elo": "1632.98"
         },
         {
             "player": "Silver Seraph",
-            "score_mean": "57.83",
-            "score_sum": "4510.64",
-            "rounds_played": 78,
-            "wins": 13,
-            "elo": "1727.38"
+            "score_mean": "58.10",
+            "score_sum": "4589.80",
+            "rounds_played": 79,
+            "wins": 14,
+            "elo": "1741.44"
         },
         {
             "player": "QKey",
@@ -370,6 +370,12 @@
         }
     ],
     "rounds": [
+        {
+            "round": 169,
+            "winner": [
+                "Silver Seraph"
+            ]
+        },
         {
             "round": 168,
             "winner": [
